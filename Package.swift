@@ -24,8 +24,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "LyraPaymentSDKBinary",
-            url: "https://raw.githubusercontent.com/lyra/ios-sdk/4.2.2/LyraPaymentSDK.xcframework.zip",
-            checksum: "53f875fcb0a260a08ee52d05110ab9031ef23b695aa1c6ffe7ba7cfb4d59f3d6"
+            url: "https://raw.githubusercontent.com/lyra/ios-sdk/4.3.0/LyraPaymentSDK.xcframework.zip",
+            checksum: "5ab59bf054bd901ddda9db85f29bd375b5819dd23fe98e4e734ac66517d27205"
         ),
         .target(
             name: "LyraPaymentSDKTarget",
