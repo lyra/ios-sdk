@@ -13,10 +13,6 @@ let package = Package(
     ],
     dependencies: [
         .package(
-            url: "https://github.com/lyra/Material.git",
-            exact: "1.0.12"
-        ),
-        .package(
             url: "https://github.com/lyra/card-scan-ios.git",
             exact: "1.0.2"
         )
@@ -31,7 +27,6 @@ let package = Package(
             name: "LyraPaymentSDKTarget",
             dependencies: [
                 "LyraPaymentSDKBinary",
-                .product(name: "LyraMaterial", package: "Material"),
                 .product(name: "LyraCardScan", package: "card-scan-ios")
             ]
         )
